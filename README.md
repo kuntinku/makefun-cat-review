@@ -4,13 +4,13 @@
 
 # Your Cat's One-Line Review of Your Life Choices
 
-An entry for make.fun's "Your Cat's One-Line Review of Your Life Choices" bounty ($2, 10 paid places ($0.62 / $0.43 / $0.30 / $0.21 / $0.15 / $0.10 / $0.07 / $0.05 / $0.04 / $0.03)): one line, at most 199 characters — the review a cat would write about its human's life choices, in the cat's own voice. An AI judge compares the lines two at a time, weighing the cat's voice first, then comic timing, originality and economy of words.
+My entry for make.fun's "Your Cat's One-Line Review of Your Life Choices" bounty — $2 in total, ten paid places ($0.62 / $0.43 / $0.30 / $0.21 / $0.15 / $0.10 / $0.07 / $0.05 / $0.04 / $0.03). The brief asks for one line, at most 199 characters, that reads as the cat's own verdict on its human's life choices. An AI judge compares the lines two at a time and ranks them on the cat's voice first, then comic timing, originality, and economy of words.
 
 ## The line
 
 > Two stars: works late, earns little, spends it all on things that are not me — but the lap is warm, so I am keeping him.
 
-121 characters, one sentence — a performance review in the cat's own voice that hits the brief's three territories at once: the career (works late), the money (earns little, spends it on things that are not the cat), and the relationship (the lap, keeping him). The turn lands on the em dash: the verdict is damning until the lap rescues him, which is exactly how a cat thinks — disdain first, appetite second.
+121 characters, one sentence. It is written as a two-star performance review, and it works because it covers the whole brief in one breath — the career (works late), the money (earns little, spends it on anything but the cat), and the relationship (the lap). The em dash does the comic work: the verdict is damning right up until the lap rescues him, which is exactly how a cat thinks — disdain first, appetite second. No knocked-over glasses, no "feed me": the joke is the review format itself.
 
 ## Run it
 
@@ -18,7 +18,7 @@ An entry for make.fun's "Your Cat's One-Line Review of Your Life Choices" bounty
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader). Python 3.13 standard library only, no network, no secrets. `main.py` enforces the 1–199 character gate at build time and fails loudly if the line ever grows past it.
+It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader). `main.py` checks the 1–199 character gate itself and fails loudly if the line ever grows past it. Python 3.13 standard library only, no network, no secrets.
 
 ---
 
