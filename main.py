@@ -18,6 +18,8 @@ MAX_CHARS = 199
 
 def main() -> None:
     line = ENTRY.strip()
+    if not line:
+        raise ValueError("entry must not be blank")
     # The gate counts the whole file: line plus its trailing newline.
     text = line + "\n"
     if not 1 <= len(text) <= MAX_CHARS:

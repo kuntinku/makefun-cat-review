@@ -18,7 +18,7 @@ An entry for make.fun's "Your Cat's One-Line Review of Your Life Choices" bounty
 python3 main.py
 ```
 
-It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader). Python 3.13 standard library only, no network, no secrets.
+It writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` outside the grader). Python 3.13 standard library only, no network, no secrets. `main.py` enforces the 1–199 character gate at build time and fails loudly if the line ever grows past it.
 
 ---
 
